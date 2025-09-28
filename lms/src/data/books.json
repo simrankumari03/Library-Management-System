@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Clean Code", "author": "Robert C. Martin", "status": "available", "ratings": [5,4] },
+  { "id": 2, "title": "Eloquent JavaScript", "author": "Marijn Haverbeke", "status": "issued", "ratings": [4,3] },
+  { "id": 3, "title": "React Explained", "author": "Zac Gordon", "status": "available", "ratings": [] }
+]

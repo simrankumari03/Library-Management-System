@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "bookTitle": "Clean Code",
+    "studentName": "Alice Johnson",
+    "issueDate": "2025-09-01",
+    "dueDate": "2025-09-10",
+    "returnDate": null
+  },
+  {
+    "id": 2,
+    "bookTitle": "Eloquent JavaScript",
+    "studentName": "Bob Smith",
+    "issueDate": "2025-08-25",
+    "dueDate": "2025-09-05",
+    "returnDate": "2025-09-04"
+  }
+]

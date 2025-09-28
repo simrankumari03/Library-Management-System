@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "message": "Book 'Clean Code' is due on 2025-09-10.",
+    "date": "2025-09-08"
+  },
+  {
+    "id": 2,
+    "message": "Library will be closed on 2025-09-30.",
+    "date": "2025-09-05"
+  }
+]
